@@ -1,0 +1,22 @@
+:root {
+  --primary-color: #2ecc71;
+  --secondary-color: #27ae60;
+}
+
+.social-campaign-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+.campaign-content {
+  display: flex;
+  gap: 15px;
+}
+
+.platform-badge {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 5px 10px;
+  border-radius: 15px;
+}

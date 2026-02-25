@@ -1,2 +1,5 @@
-# jarviss-component-social-campaign-engine
-social_campaign_engine — Componente riutilizzabile Jarviss AI
+# social_campaign_engine
+
+Motore automatico per generazione contenuti social con AI e tracciamento performance
+
+Componente riutilizzabile generato automaticamente da Jarviss AI Evolution Engine.

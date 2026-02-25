@@ -1,0 +1,11 @@
+{
+  "name": "@jarviss/social-campaign-engine",
+  "version": "1.0.0",
+  "description": "Motore automatico per generazione contenuti social con AI",
+  "main": "SocialCampaignEngine.js",
+  "type": "module",
+  "dependencies": {
+    "@jarviss/ai-core": "^2.0.0"
+  },
+  "keywords": ["social", "ai", "marketing", "jarviss"]
+}
